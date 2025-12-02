@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Still curious what your business might be worth?</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body style="Margin:0;padding:0;background-color:#E9F0E0;">
+  <center style="width:100%;background-color:#E9F0E0;">
+    <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%">
+      <tr>
+        <td align="center" style="padding:20px 10px;">
+          <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="max-width:600px;background-color:#FFFFFF;">
+            
+            <!-- Preheader -->
+            <tr>
+              <td style="font-size:0;line-height:0;color:#ffffff;">
+                <span style="display:none;max-height:0;overflow:hidden;mso-hide:all;">
+                  Many owners are seeing strong interest from qualified buyers—curious what a future sale could look like?
+                </span>
+              </td>
+            </tr>
+
+            <!-- Logo -->
+            <tr>
+              <td align="left" style="padding:20px 24px 10px 24px;">
+                <img src="https://cdn.gorilladash.com/static/clients/tworld/images/logos/TBALogo_origin.png?trim=120,120&auto=webp&dpr=2%202x&width=500&crop=17:4" 
+                     alt="Transworld Business Advisors" 
+                     width="260" 
+                     style="display:block;border:0;max-width:100%;height:auto;">
+              </td>
+            </tr>
+
+            <!-- Headline -->
+            <tr>
+              <td align="left" style="padding:10px 24px 0 24px;">
+                <h1 style="Margin:0;font-family:Georgia,'Times New Roman',serif;font-size:24px;line-height:30px;color:#00461C;font-weight:normal;">
+                  Still curious what your business might be worth?
+                </h1>
+              </td>
+            </tr>
+
+            <!-- Body Copy -->
+            <tr>
+              <td align="left" style="padding:16px 24px 0 24px;">
+                <p style="Margin:0;font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:22px;color:#231F20;">
+                  Hi there — a quick follow up to the letter we just sent, especially since many owners are seeing strong interest from qualified buyers right now.
+                </p>
+              </td>
+            </tr>
+
+            <tr>
+              <td align="left" style="padding:12px 24px 0 24px;">
+                <p style="Margin:0;font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:22px;color:#231F20;">
+                  If you’re curious about what your business might be worth or what a future sale could look like, we’d be happy to walk you through the process and answer any questions.
+                </p>
+              </td>
+            </tr>
+
+            <tr>
+              <td align="left" style="padding:12px 24px 0 24px;">
+                <p style="Margin:0;font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:22px;color:#231F20;">
+                  Would you be open to a brief, confidential call to explore your options? We are happy to have a conversation whenever the timing feels right.
+                </p>
+              </td>
+            </tr>
+
+            <!-- CTA Button -->
+            <tr>
+              <td align="center" style="padding:20px 24px 24px 24px;">
+                <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+                  <tr>
+                    <td align="center" bgcolor="#00461C" style="border-radius:4px;">
+                      <a href="mailto:tbowman@tworld.com" 
+                         style="display:inline-block;padding:12px 26px;font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:18px;color:#FFFFFF;text-decoration:none;">
+                        Email Tyler to start the conversation
+                      </a>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <!-- Signature -->
+            <tr>
+              <td align="left" style="padding:0 24px 24px 24px;border-top:1px solid #E9F0E0;">
+                
+                <p style="Margin:16px 0 4px 0;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:20px;color:#00461C;font-weight:bold;">
+                  Tyler Bowman, CM&amp;AA, CEPA &amp; Shara Hubert
+                </p>
+
+                <p style="Margin:0;font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:20px;color:#231F20;">
+                  Transworld Business Advisors of Colorado<br>
+                  5261 S Quebec St., Suite 200<br>
+                  Greenwood Village, CO 80111
+                </p>
+
+                <p style="Margin:12px 0 0 0;font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:20px;color:#231F20;">
+                  <strong>Tyler:</strong> 720-702-1625 &nbsp; | &nbsp; 
+                  <a href="mailto:tbowman@tworld.com" style="color:#00461C;text-decoration:none;">tbowman@tworld.com</a><br>
+                  <strong>Shara:</strong> 720-792-209 &nbsp; | &nbsp; 
+                  <a href="mailto:shubert@tworld.com" style="color:#00461C;text-decoration:none;">shubert@tworld.com</a>
+                </p>
+
+                <p style="Margin:12px 0 0 0;font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:18px;color:#9D7D4F;">
+                  Good Deals, Good People.
+                </p>
+
+              </td>
+            </tr>
+
+          </table>
+        </td>
+      </tr>
+    </table>
+  </center>
+</body>
+</html>
